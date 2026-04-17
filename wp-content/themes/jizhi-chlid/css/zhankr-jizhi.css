@@ -54,7 +54,7 @@
     position: absolute;
     height: 20px;
     width: 20px;
-    background-image: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/side-entrynums.png);
+    background-image: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/side-entrynums.png);
     background-repeat: no-repeat;
     background-position: 0px 0px;
     bottom: 27px;
@@ -83,7 +83,7 @@
     position: absolute;
     top: 0;
     left: 0;
-    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/adsidesmall.png) no-repeat top / cover;
+    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/adsidesmall.png) no-repeat top / cover;
     /*animation: roat 1s ease-in-out infinite alternate;*/
     -webkit-animation: two-up-down .8s ease infinite 80ms alternate;
     animation: two-up-down .8s ease infinite 80ms alternate;
@@ -108,7 +108,7 @@
     right: 0px;
     width: 100%;
     height: 100%;
-    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/adside.png) no-repeat top /100% auto;
+    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/adside.png) no-repeat top /100% auto;
     display: inline;
 
 }
@@ -120,7 +120,7 @@
     position: relative;
     top: 20px;
     left: 0;
-    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/act1118Text.png) no-repeat center /100%;
+    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/act1118Text.png) no-repeat center /100%;
     animation: scaleact 0.8s ease-in-out infinite alternate;
 }
 
@@ -131,7 +131,7 @@
     position: absolute;
     width: 100%;
     height: 100%;
-    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/act1118lon.png) no-repeat center;
+    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/act1118lon.png) no-repeat center;
     animation: opac 0.5s infinite alternate;
 }
 
@@ -242,7 +242,7 @@
     text-align: center;
     line-height: 22px;
     color: #A80000;
-    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/act1118sidebtn.png) no-repeat center /100%;
+    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/act1118sidebtn.png) no-repeat center /100%;
 }
 #right_ad_20200520 .ly-db-text {
     width: 143px;
@@ -255,7 +255,7 @@
     text-align: center;
     line-height: 22px;
     color: #A80000;
-    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.4/wp-content/themes/jizhi-chlid/images/adsidetext.png) no-repeat center /100%;
+    background: url(https://fastly.jsdelivr.net/gh/daniellee5567/loowp3@1.2/wp-content/themes/jizhi-chlid/images/adsidetext.png) no-repeat center /100%;
     animation: scaleact .8s linear alternate infinite;
 }
 
